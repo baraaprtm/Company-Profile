@@ -1,0 +1,315 @@
+/* ======================================
+   GLOBAL STYLES
+====================================== */
+body {
+  font-family: "Inter", sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+.section {
+  padding: 60px 0;
+}
+
+section h3,
+section h4 {
+  margin-bottom: 30px;
+}
+
+.text-shadow {
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+/* ======================================
+   NAVBAR STYLES
+====================================== */
+.navbar-fixed nav {
+  border-radius: 0 0 12px 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Link Navbar */
+.nav-link {
+  position: relative;
+  font-weight: 500;
+  font-size: 1rem;
+  color: white !important;
+  transition: color 0.3s;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  height: 2px;
+  width: 0;
+  background: white;
+  transition: width 0.3s;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* Navbar Transparan */
+.nav-transparent {
+  background: transparent !important;
+  transition: background-color 0.4s ease, box-shadow 0.4s ease;
+  padding-top: 10px;
+}
+
+.nav-transparent .brand-logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #ffffff !important;
+  letter-spacing: 1px;
+}
+
+.nav-transparent .sidenav-trigger i,
+.nav-transparent ul li a {
+  color: #ffffff !important;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+/* Navbar saat Scroll */
+nav.scrolled {
+  background: linear-gradient(to right, #009688, #4db6ac) !important;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+nav.scrolled .brand-logo,
+nav.scrolled .sidenav-trigger i,
+nav.scrolled ul li a {
+  color: #ffffff !important;
+}
+
+/* ======================================
+   SLIDER
+====================================== */
+.slider .caption h3,
+.slider .caption h5 {
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.4);
+  animation: fadeInUp 1s ease-in-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ======================================
+   ABOUT SECTION
+====================================== */
+#about {
+  background: linear-gradient(135deg, #e0f7fa, #ffffff);
+  padding: 80px 20px;
+}
+
+.about-heading {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.about-content h5 {
+  font-weight: 600;
+  color: #00796b;
+}
+
+.skill-label {
+  font-weight: 600;
+  margin-top: 20px;
+  color: #004d40;
+}
+
+.progress {
+  background-color: #e0e0e0;
+}
+
+/* ======================================
+   SERVICES SECTION
+====================================== */
+#services {
+  padding: 60px 20px;
+  background-color: #f9f9f9;
+}
+
+#services .service-card,
+.service-card {
+  background: #ffffff;
+  padding: 30px 20px;
+  border-radius: 16px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+#services .service-card:hover,
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.1);
+}
+
+#services .service-icon,
+.service-icon {
+  font-size: 48px;
+  color: #26a69a;
+  margin-bottom: 15px;
+  display: inline-block;
+}
+
+#services .service-card h5 {
+  margin-bottom: 10px;
+  font-weight: 600;
+  font-size: 1.25rem;
+}
+
+#services .service-card p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* ======================================
+   CLIENTS SECTION
+====================================== */
+.clients img {
+  width: 100%;
+  max-width: 150px;
+  height: 100px;
+  object-fit: contain;
+  filter: grayscale(1);
+  opacity: 0.8;
+  transition: 0.3s;
+  display: block;
+  margin: 0 auto;
+}
+
+.clients img:hover {
+  filter: none;
+  opacity: 1;
+  transform: scale(1.05);
+}
+
+/* ======================================
+   PORTFOLIO SECTION
+====================================== */
+.portfolio .col {
+  margin-bottom: 20px;
+}
+
+.portfolio img,
+.materialboxed {
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.portfolio img:hover,
+.materialboxed:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* ======================================
+   CONTACT SECTION
+====================================== */
+input[type="text"],
+input[type="email"],
+textarea,
+input,
+textarea.materialize-textarea {
+  border-radius: 8px !important;
+  background-color: #f0f0f0;
+  padding-left: 10px;
+  min-height: 40px;
+}
+
+textarea.materialize-textarea {
+  min-height: 120px;
+}
+
+input:focus,
+textarea:focus {
+  border-bottom: 1px solid #009688 !important;
+  box-shadow: 0 1px 0 0 #009688 !important;
+}
+
+.btn-large {
+  border-radius: 30px;
+  padding: 0 2rem;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.collection-item.avatar .title {
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.collection .collection-item {
+  border: none;
+  padding-left: 72px; /* spacing for avatar */
+}
+
+/* ======================================
+   SIDENAV
+====================================== */
+.sidenav {
+  background: #ffffff;
+  width: 250px;
+  padding-top: 20px !important;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.1);
+  transform: translateX(100%);
+  transition: transform 0.3s ease;
+}
+
+.sidenav.open {
+  transform: translateX(0);
+}
+
+.sidenav li {
+  margin: 0;
+}
+
+.sidenav li > a {
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: #009688 !important;
+  padding: 14px 24px;
+  display: block;
+  border-bottom: 1px solid #f0f0f0;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.sidenav li > a:hover {
+  background-color: #e0f2f1;
+  color: #00695c !important;
+}
+
+/* Header dalam Sidenav */
+.sidenav .sidenav-header {
+  padding: 20px 24px 10px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #004d40;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+/* Backdrop untuk Sidenav */
+#sidenav-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 990;
+  display: none;
+}
